@@ -144,8 +144,8 @@
         ],
         "dockerImage": "ghcr.io/jbjardine/reviewd-cloudron@sha256:c0ebdedf9454843fe2def94c4b2341ac8deb40410247353e8bf584358b1f2ca1"
       },
-      "publishState": "testing",
-      "ts": "Sat, 28 Nov 2026 00:40:54 GMT",
+      "publishState": "published",
+      "ts": "Sat, 28 Nov 2026 00:41:16 GMT",
       "creationDate": "Sat, 28 Nov 2026 00:40:54 GMT"
     }
   }
