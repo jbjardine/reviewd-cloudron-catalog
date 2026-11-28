@@ -98,6 +98,55 @@
       "publishState": "published",
       "ts": "Sat, 28 Nov 2026 00:11:09 GMT",
       "creationDate": "Sat, 28 Nov 2026 00:10:48 GMT"
+    },
+    "0.8.0-16": {
+      "manifest": {
+        "id": "io.github.jbjardine.reviewd-cloudron",
+        "title": "Reviewd",
+        "description": "Operator-enrolled GitLab merge request reviews with Reviewd and the Codex CLI.",
+        "tagline": "GitLab merge request reviews",
+        "manifestVersion": 2,
+        "version": "0.8.0-16",
+        "upstreamVersion": "0.8.0",
+        "website": "https://github.com/simion/reviewd",
+        "contactEmail": "jbjardine@users.noreply.github.com",
+        "packagerName": "jbjardine",
+        "packagerUrl": "https://github.com/jbjardine/reviewd-cloudron",
+        "packageUrl": "https://github.com/jbjardine/reviewd-cloudron",
+        "minBoxVersion": "10.0.0",
+        "httpPort": 8080,
+        "healthCheckPath": "/health",
+        "configurePath": "/",
+        "tags": [
+          "git"
+        ],
+        "changelog": "Support one shared GitLab bot token and repair Codex state after restores.",
+        "backupCommand": "true",
+        "restoreCommand": "rm -f -- /app/data/poll-repository && touch /app/data/restore-needs-check",
+        "addons": {
+          "localstorage": {
+            "sqlite": {
+              "paths": [
+                "/app/data/state/state.db"
+              ]
+            }
+          },
+          "proxyAuth": {
+            "path": "!regexp:^/health$"
+          },
+          "scim": {}
+        },
+        "capabilities": [],
+        "memoryLimit": 536870912,
+        "iconUrl": "https://raw.githubusercontent.com/jbjardine/reviewd-cloudron-catalog/main/icons/0.8.0-16.png",
+        "mediaLinks": [
+          "https://raw.githubusercontent.com/jbjardine/reviewd-cloudron-catalog/main/icons/0.8.0-16.png"
+        ],
+        "dockerImage": "ghcr.io/jbjardine/reviewd-cloudron@sha256:c0ebdedf9454843fe2def94c4b2341ac8deb40410247353e8bf584358b1f2ca1"
+      },
+      "publishState": "testing",
+      "ts": "Sat, 28 Nov 2026 00:40:54 GMT",
+      "creationDate": "Sat, 28 Nov 2026 00:40:54 GMT"
     }
   }
 }
