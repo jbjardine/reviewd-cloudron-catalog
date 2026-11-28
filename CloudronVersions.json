@@ -1,5 +1,5 @@
 {
-  "stable": false,
+  "stable": true,
   "versions": {
     "0.8.0-13": {
       "manifest": {
@@ -95,8 +95,8 @@
         ],
         "dockerImage": "ghcr.io/jbjardine/reviewd-cloudron@sha256:c75c2150ca952486fa1251a2f7bb779f8d5bcbfa95e95b4bfed46fe452dd6425"
       },
-      "publishState": "testing",
-      "ts": "Sat, 28 Nov 2026 00:10:48 GMT",
+      "publishState": "published",
+      "ts": "Sat, 28 Nov 2026 00:11:09 GMT",
       "creationDate": "Sat, 28 Nov 2026 00:10:48 GMT"
     }
   }
