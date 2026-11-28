@@ -294,6 +294,55 @@
       "publishState": "published",
       "ts": "Sat, 28 Nov 2026 16:58:55 GMT",
       "creationDate": "Sat, 28 Nov 2026 16:58:55 GMT"
+    },
+    "0.8.0-20": {
+      "manifest": {
+        "id": "io.github.jbjardine.reviewd-cloudron",
+        "title": "Reviewd",
+        "description": "Operator-enrolled GitLab merge request reviews with Reviewd and the Codex CLI.",
+        "tagline": "GitLab merge request reviews",
+        "manifestVersion": 2,
+        "version": "0.8.0-20",
+        "upstreamVersion": "0.8.0",
+        "website": "https://github.com/simion/reviewd",
+        "contactEmail": "jbjardine@users.noreply.github.com",
+        "packagerName": "jbjardine",
+        "packagerUrl": "https://github.com/jbjardine/reviewd-cloudron",
+        "packageUrl": "https://github.com/jbjardine/reviewd-cloudron",
+        "minBoxVersion": "10.0.0",
+        "httpPort": 8080,
+        "healthCheckPath": "/health",
+        "configurePath": "/",
+        "tags": [
+          "git"
+        ],
+        "changelog": "Restore the Carbone interface, add per-project review options, configure GitLab before enrollment and measure Codex token usage. API billing requires an explicitly configured credential and route.",
+        "backupCommand": "true",
+        "restoreCommand": "rm -f -- /app/data/poll-repository && touch /app/data/restore-needs-check",
+        "addons": {
+          "localstorage": {
+            "sqlite": {
+              "paths": [
+                "/app/data/state/state.db"
+              ]
+            }
+          },
+          "proxyAuth": {
+            "path": "!regexp:^/(health|gitlab/webhook)$"
+          },
+          "scim": {}
+        },
+        "capabilities": [],
+        "memoryLimit": 536870912,
+        "iconUrl": "https://raw.githubusercontent.com/jbjardine/reviewd-cloudron-catalog/main/icons/0.8.0-20.png",
+        "mediaLinks": [
+          "https://raw.githubusercontent.com/jbjardine/reviewd-cloudron-catalog/main/icons/0.8.0-20.png"
+        ],
+        "dockerImage": "ghcr.io/jbjardine/reviewd-cloudron@sha256:289013c0e4398379ad5dde70e29768a1632a763f7bcfccebb47baa911319f496"
+      },
+      "publishState": "published",
+      "ts": "Sat, 28 Nov 2026 19:44:37 GMT",
+      "creationDate": "Sat, 28 Nov 2026 19:44:36 GMT"
     }
   }
 }
