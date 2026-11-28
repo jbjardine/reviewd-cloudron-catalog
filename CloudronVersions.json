@@ -196,6 +196,55 @@
       "publishState": "published",
       "ts": "Sat, 28 Nov 2026 01:14:22 GMT",
       "creationDate": "Sat, 28 Nov 2026 01:14:22 GMT"
+    },
+    "0.8.0-18": {
+      "manifest": {
+        "id": "io.github.jbjardine.reviewd-cloudron",
+        "title": "Reviewd",
+        "description": "Operator-enrolled GitLab merge request reviews with Reviewd and the Codex CLI.",
+        "tagline": "GitLab merge request reviews",
+        "manifestVersion": 2,
+        "version": "0.8.0-18",
+        "upstreamVersion": "0.8.0",
+        "website": "https://github.com/simion/reviewd",
+        "contactEmail": "jbjardine@users.noreply.github.com",
+        "packagerName": "jbjardine",
+        "packagerUrl": "https://github.com/jbjardine/reviewd-cloudron",
+        "packageUrl": "https://github.com/jbjardine/reviewd-cloudron",
+        "minBoxVersion": "10.0.0",
+        "httpPort": 8080,
+        "healthCheckPath": "/health",
+        "configurePath": "/",
+        "tags": [
+          "git"
+        ],
+        "changelog": "Request or retry reviews from Reviewd or a GitLab comment, choose watched projects, and track review and token health.",
+        "backupCommand": "true",
+        "restoreCommand": "rm -f -- /app/data/poll-repository && touch /app/data/restore-needs-check",
+        "addons": {
+          "localstorage": {
+            "sqlite": {
+              "paths": [
+                "/app/data/state/state.db"
+              ]
+            }
+          },
+          "proxyAuth": {
+            "path": "!regexp:^/(health|gitlab/webhook)$"
+          },
+          "scim": {}
+        },
+        "capabilities": [],
+        "memoryLimit": 536870912,
+        "iconUrl": "https://raw.githubusercontent.com/jbjardine/reviewd-cloudron-catalog/main/icons/0.8.0-18.png",
+        "mediaLinks": [
+          "https://raw.githubusercontent.com/jbjardine/reviewd-cloudron-catalog/main/icons/0.8.0-18.png"
+        ],
+        "dockerImage": "ghcr.io/jbjardine/reviewd-cloudron@sha256:cd5cc41337bdf1c9b212a43d50b0d96676b246e3f98f4fccb5cc04e591168925"
+      },
+      "publishState": "published",
+      "ts": "Sat, 28 Nov 2026 08:01:37 GMT",
+      "creationDate": "Sat, 28 Nov 2026 08:01:37 GMT"
     }
   }
 }
